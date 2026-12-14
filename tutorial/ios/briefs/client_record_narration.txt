@@ -1,0 +1,13 @@
+To add a client, open Clients from the menu at the bottom right, then tap the plus button.
+
+Choose who you are adding: a consumer, a dealer or supplier, or a company buying for itself. Here, a consumer.
+
+Enter their first and last name, email and phone. A nickname is optional.
+
+You can also add their website, Instagram handle, and passport or ID number.
+
+Open Address to add their street, city, postcode and country.
+
+Under More details, set their tier, preferred brands, last contact date, tags and any notes.
+
+Tap Save client. They are now in your client list, ready to choose as a buyer.

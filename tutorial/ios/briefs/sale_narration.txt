@@ -1,0 +1,19 @@
+To log a sale, tap Log a sale in Home's quick actions, and choose Regular Sale.
+
+Then pick the watch you are selling from your stock.
+
+You can also start from the watch itself, so it is already chosen. Choose Regular Sale and continue.
+
+Choose the buyer. Search your clients, or add a new one here.
+
+The buyer is set. Below, you can link the supplier or consignor the watch came from.
+
+Enter the sale price, the currency and the date. Talia shows your landed cost, and your profit on the sale.
+
+The buyer has paid in full, so choose Paid, and set the payment date. If they have only paid a deposit, choose Deposit instead.
+
+Then choose how they paid. Turn on split payment if they used more than one method.
+
+Check the review. The invoice due date defaults to thirty days after the sale. Then tap Log sale.
+
+The sale is logged. Send the invoice to your client now, customise it first, or view the sale.
