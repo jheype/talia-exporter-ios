@@ -1,0 +1,269 @@
+{
+ "frames_dir": "/home/claude/ios-tut/src/shots/02-Home",
+ "title": "Home",
+ "kicker": "TALIA APP TUTORIAL",
+ "chip_label": "HOME",
+ "next": "Sales performance",
+ "scenes": [
+  {
+   "frame": "02-01-01-today-and-watchlist.png",
+   "y": 0,
+   "box": [
+    3,
+    6,
+    94,
+    9
+   ],
+   "caption": "Home is where your day starts.",
+   "narration": "Home is where your day starts. Talia greets you, then shows what needs your attention.",
+   "speech": 5.77,
+   "fixed_top": 0,
+   "bar": {
+    "rect": [
+     30,
+     1443,
+     730,
+     1582
+    ],
+    "radius": 69,
+    "pad": 34
+   }
+  },
+  {
+   "frame": "02-01-01-today-and-watchlist.png",
+   "y": 0,
+   "box": [
+    3,
+    16,
+    94,
+    49
+   ],
+   "caption": "Upcoming: your tasks and events for the week.",
+   "narration": "Upcoming lists your tasks and events for the next seven days. Calendar, at the top right, opens your full diary.",
+   "speech": 7.69,
+   "fixed_top": 0,
+   "bar": {
+    "rect": [
+     30,
+     1443,
+     730,
+     1582
+    ],
+    "radius": 69,
+    "pad": 34
+   }
+  },
+  {
+   "frame": "02-01-02-today-and-watchlist.png",
+   "y": 536,
+   "box": [
+    3,
+    7,
+    94,
+    38
+   ],
+   "caption": "Your watchlist: trade price and 30-day move.",
+   "narration": "Scroll down to your watchlist. Each reference shows its trade price in pounds and how far it moved over thirty days.",
+   "speech": 8.08,
+   "fixed_top": 0,
+   "bar": {
+    "rect": [
+     30,
+     1443,
+     730,
+     1582
+    ],
+    "radius": 69,
+    "pad": 34
+   }
+  },
+  {
+   "frame": "02-01-02-today-and-watchlist.png",
+   "y": 536,
+   "box": [
+    3,
+    47,
+    94,
+    23
+   ],
+   "caption": "Overview: revenue and gross profit.",
+   "narration": "Overview shows your revenue and gross profit. Tap a period, such as seven days, to change the view.",
+   "speech": 6.92,
+   "fixed_top": 0,
+   "tap": [
+    12,
+    52.3
+   ],
+   "tap_delay": 3.4,
+   "bar": {
+    "rect": [
+     30,
+     1443,
+     730,
+     1582
+    ],
+    "radius": 69,
+    "pad": 34
+   }
+  },
+  {
+   "frame": "02-02-01-seven-day-overview.png",
+   "y": 740,
+   "box": [
+    3,
+    23,
+    94,
+    19
+   ],
+   "caption": "Now showing the last seven days.",
+   "narration": "The figures now cover the last seven days, compared with the seven days before. You can switch the currency here too.",
+   "speech": 8.08,
+   "fixed_top": 0,
+   "bar": {
+    "rect": [
+     30,
+     1443,
+     730,
+     1582
+    ],
+    "radius": 69,
+    "pad": 34
+   }
+  },
+  {
+   "frame": "02-01-03-today-and-watchlist.png",
+   "y": 1071,
+   "box": [
+    3,
+    12,
+    94,
+    21
+   ],
+   "caption": "Quick actions: one tap to start.",
+   "narration": "Quick actions start the most common jobs in one tap: add a watch, add a client, log a sale or create an invoice.",
+   "speech": 8.85,
+   "fixed_top": 0,
+   "bar": {
+    "rect": [
+     30,
+     1443,
+     730,
+     1582
+    ],
+    "radius": 69,
+    "pad": 34
+   }
+  },
+  {
+   "frame": "02-01-03-today-and-watchlist.png",
+   "y": 1071,
+   "box": [
+    3,
+    34,
+    94,
+    53
+   ],
+   "caption": "Recent activity and overdue tasks.",
+   "narration": "Below, recent activity shows what your team has done, and overdue tasks show what is late. View all opens the full list.",
+   "speech": 8.46,
+   "fixed_top": 0,
+   "bar": {
+    "rect": [
+     30,
+     1443,
+     730,
+     1582
+    ],
+    "radius": 69,
+    "pad": 34
+   }
+  },
+  {
+   "frame": "02-01-02-today-and-watchlist.png",
+   "y": 536,
+   "box": [
+    3,
+    10,
+    94,
+    6
+   ],
+   "caption": "Tap a watch to open it.",
+   "narration": "To look closer, tap any watch in your watchlist.",
+   "speech": 3.46,
+   "fixed_top": 0,
+   "tap": [
+    50,
+    12.6
+   ],
+   "tap_delay": 1.3,
+   "bar": {
+    "rect": [
+     30,
+     1443,
+     730,
+     1582
+    ],
+    "radius": 69,
+    "pad": 34
+   }
+  },
+  {
+   "frame": "02-03-01-open-a-watch-from-the-watchlist.png",
+   "y": 0,
+   "box": [
+    3,
+    38.5,
+    94,
+    17.5
+   ],
+   "caption": "Trade price, range and last update.",
+   "narration": "The trade price comes first, with its range and when it was last updated.",
+   "speech": 5.38,
+   "fixed_top": 11.5,
+   "enter": "sheet"
+  },
+  {
+   "frame": "02-03-01-open-a-watch-from-the-watchlist.png",
+   "y": 0,
+   "box": [
+    3,
+    58,
+    94,
+    35
+   ],
+   "caption": "Team notes stay private to your team.",
+   "narration": "Team notes are only visible to your team. Add a buy or sell price and choose how long it stays valid.",
+   "speech": 8.08,
+   "fixed_top": 11.5
+  },
+  {
+   "frame": "02-03-02-open-a-watch-from-the-watchlist.png",
+   "y": 453,
+   "box": [
+    3,
+    43,
+    94,
+    57
+   ],
+   "caption": "Flag an issue and read the price history.",
+   "narration": "Spot a problem? Flag an issue. Below, the price history charts the last seven days.",
+   "speech": 5.77,
+   "fixed_top": 11.5
+  },
+  {
+   "frame": "02-03-03-open-a-watch-from-the-watchlist.png",
+   "y": 906,
+   "box": [
+    3,
+    50,
+    94,
+    46
+   ],
+   "caption": "Changes, highs and lows, and specifications.",
+   "narration": "Further down are the daily and seven-day changes, the highs and lows, and the watch's specifications.",
+   "speech": 6.15,
+   "fixed_top": 11.5
+  }
+ ],
+ "gap": 0.35
+}

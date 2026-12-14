@@ -1,0 +1,23 @@
+Home is where your day starts. Talia greets you, then shows what needs your attention.
+
+Upcoming lists your tasks and events for the next seven days. Calendar, at the top right, opens your full diary.
+
+Scroll down to your watchlist. Each reference shows its trade price in pounds and how far it moved over thirty days.
+
+Overview shows your revenue and gross profit. Tap a period, such as seven days, to change the view.
+
+The figures now cover the last seven days, compared with the seven days before. You can switch the currency here too.
+
+Quick actions start the most common jobs in one tap: add a watch, add a client, log a sale or create an invoice.
+
+Below, recent activity shows what your team has done, and overdue tasks show what is late. View all opens the full list.
+
+To look closer, tap any watch in your watchlist.
+
+The trade price comes first, with its range and when it was last updated.
+
+Team notes are only visible to your team. Add a buy or sell price and choose how long it stays valid.
+
+Spot a problem? Flag an issue. Below, the price history charts the last seven days.
+
+Further down are the daily and seven-day changes, the highs and lows, and the watch's specifications.
