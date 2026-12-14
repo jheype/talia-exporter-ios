@@ -1,0 +1,121 @@
+#!/usr/bin/env python3
+"""Scene plans for the iOS tutorials (frames from the 1.2.0 PNG pack). Writes <name>.json specs."""
+import json, os
+
+ROOT = '/home/claude/ios-tut/src/shots'
+PILL = {'rect': [30, 1443, 730, 1582], 'radius': 69, 'pad': 34}
+FAB = {'rect': [633, 1355, 731, 1425], 'radius': 35, 'pad': 10, 'to_bottom': False}
+
+
+def S(frame, y, box, caption, narration, **kw):
+    d = {'frame': frame, 'y': y, 'box': box, 'caption': caption, 'narration': narration}
+    d.update(kw)
+    return d
+
+
+def spec(name, title, chip, nxt, folder, scenes, **kw):
+    sp = {'frames_dir': os.path.join(ROOT, folder), 'title': title, 'kicker': 'TALIA APP TUTORIAL',
+          'chip_label': chip, 'next': nxt, 'gap': 0.35, 'scenes': scenes}
+    sp.update(kw)
+    for sc in sp['scenes']:
+        sc.setdefault('speech', round(len(sc['narration'].split()) / 2.6, 2))
+    json.dump(sp, open(f'{name}.json', 'w'), indent=1)
+    open(f'{name}_narration.txt', 'w').write('\n\n'.join(s['narration'] for s in scenes) + '\n')
+    return sp
+
+
+SP = '03-01-01-sales-performance.png'
+SP2 = '03-01-02-sales-performance.png'
+SP3 = '03-01-03-sales-performance.png'
+SP4 = '03-01-04-sales-performance.png'
+SP5 = '03-01-05-sales-performance.png'
+sales = spec('sales', 'Sales performance', 'SALES', 'Browse your inventory', '03-Analytics', [
+    S(SP, 0, [2, 0.8, 96, 10.5], 'Sales performance at a glance.',
+      'Sales performance shows how your business is selling. Choose the period at the top: seven days, thirty days, ninety days, month to date or year to date.'),
+    S(SP, 0, [3, 13, 94, 38.5], 'Revenue for the period.',
+      'The main chart shows your revenue for the period, with the previous period underneath for comparison.'),
+    S(SP, 0, [75, 1.6, 23, 4.6], 'Tap All Team to filter.',
+      'Tap All Team to see the figures for one person.', tap=[86, 4], tap_delay=0.6),
+    S('03-02-01-filter-the-team.png', 0, [3, 64, 94, 24], 'Filter by team member.',
+      'Pick a team member, or keep the whole team.', enter='sheet'),
+    S(SP, 0, [6, 14.8, 88, 4.2], 'Switch to sales volume.',
+      'Tap Sales volume to count sales instead of revenue.', enter='sheet_close', sheet_top=63.5,
+      tap=[70, 16.8], tap_delay=0.5),
+    S('03-03-01-sales-volume.png', 0, [3, 13, 94, 38.5], 'Eight sales this period.',
+      'Now the chart counts sales: eight in the last thirty days, up on the period before.', enter='fade'),
+    S('03-03-01-sales-volume.png', 0, [3, 53, 94, 13.5], 'Gross margin and average sale.',
+      'Below, gross margin and average sale, each compared with the previous thirty days.'),
+    S(SP2, 695, [3, 0.5, 94, 39], 'Time and sales: each sale against trade.',
+      'Time and sales compares your latest sales with the current trade price: above, at or below.'),
+    S('03-04-01-compare-with-trade.png', 450, [3, 44, 94, 34.5], 'Only the sales made above trade.',
+      'Choose Above to keep only the sales made above trade. Clear trade filter brings back the whole list.'),
+    S('03-05-01-time-to-sell.png', 420, [3, 47.5, 94, 16.5], 'Tap a sale for its details.',
+      'Tap a sale to see what it sold for, how long it took to sell, and the trade price it was compared with.',
+      enter='fade', tap=[50, 50], tap_delay=-0.2),
+    S('03-05-01-time-to-sell.png', 420, [3, 82, 94, 17.5], 'Stock value and money outstanding.',
+      'Business snapshot shows the value of your stock and the money still owed to you.'),
+    S(SP2, 695, [3, 62, 94, 38], 'Net profit, stock value or revenue over time.',
+      'Financial history charts net profit, stock value or revenue over time.'),
+    S(SP3, 1390, [3, 32.5, 94, 32.5], 'Your best clients this month.',
+      'Client analytics ranks your clients by what they spent this month.'),
+    S(SP4, 2085, [3, 62, 94, 38], 'Average prices by brand, against trade.',
+      'Market analytics follows the average price for each brand, matched against trade.'),
+    S(SP5, 2779, [3, 72, 94, 28], 'Top performers on your team.',
+      'And top performers shows who on your team sold the most.'),
+])
+
+INV = '04-01-01-stock-list.png'
+INV2 = '04-01-02-stock-list.png'
+inv_kw = dict(fixed_top=18.5, bar=[PILL, FAB])
+browse = spec('inventory', 'Inventory', 'INVENTORY', 'Import stock from a CSV', '04-Inventory', [
+    S(INV, 0, [4, 6.6, 91.5, 5], 'Search your stock, or open Filters.',
+      'Inventory lists every watch in your stock. Search by brand, model or reference to find one quickly.', **inv_kw),
+    S(INV, 0, [4, 18.6, 91.5, 4.6], 'Inventory, valuations, repairs, accessories.',
+      'The tabs switch between your inventory, valuations, repairs and accessories.', **inv_kw),
+    S(INV, 0, [4, 24.6, 91.5, 18.3], 'Your stock, even without signal.',
+      'Watches you have viewed are saved for seven days, so you can check them without signal. Download for offline saves the full list.', **inv_kw),
+    S(INV, 0, [4, 43.9, 91.5, 8.3], 'Stock, value and what is available.',
+      'The summary shows how many watches you hold, their value and how many are available.', **inv_kw),
+    S(INV2, 309, [4, 23.2, 92, 14.6], 'Price, cost and days in stock.',
+      'Each watch shows its asking price, what it cost, its status and how many days it has been in stock.', **inv_kw),
+    S(INV2, 309, [74, 6.6, 21.5, 5], 'Tap Filters.',
+      'Tap Filters to narrow the list.', tap=[85, 9.1], tap_delay=0.5, **inv_kw),
+    S('04-02-01-stock-filters.png', 0, [3, 22, 94, 39.5], 'Status, condition, type and more.',
+      'Filter by status, condition, type, ownership, who bought it, and when it was bought or sold. Tap Done to apply.',
+      enter='sheet'),
+    S(INV, 0, [4, 52.7, 46, 3], 'Tap the sort line to reorder.',
+      'To change the order, tap the sort line above the list.', enter='sheet_close', sheet_top=15,
+      tap=[22, 54.2], tap_delay=0.9, **inv_kw),
+    S('04-03-01-sort-stock.png', 0, [3, 49.5, 94, 38.5], 'Sort by age, date or price.',
+      'Sort by brand, days in stock, date added, asking price or purchase price.', enter='sheet'),
+    S('04-09-01-watch-actions.png', 0, [3, 60.5, 94, 33.5], 'Press and hold a watch for actions.',
+      'Press and hold any watch for quick actions: view details, log a sale, edit, share a photo or mark it reserved.',
+      enter='sheet'),
+])
+
+csv_ = spec('import_csv', 'Import stock', 'IMPORT', 'Add a watch from the catalogue', '04-Inventory', [
+    S(INV, 0, [82, 81.6, 15, 5.8], 'Press and hold the plus button.',
+      'To import stock, press and hold the plus button.', tap=[89.7, 84.5], tap_delay=0.9, hold=True, **inv_kw),
+    S('04-05-01-quick-add.png', 0, [3, 72, 94, 23.5], 'Quick add: add, photograph or import.',
+      'Quick add lets you add a watch, take a quick photo, or import a CSV file.', enter='sheet'),
+    S('04-05-01-quick-add.png', 0, [3, 89.3, 94, 5], 'Tap Import CSV.',
+      'Tap Import CSV.', tap=[30, 91.7], tap_delay=0.3),
+    S('04-06-01-import-stock.png', 0, [3, 14.8, 94, 45], 'Choose a CSV file or paste it in.',
+      'Choose a CSV file, or paste the rows in. Brand and model are required. Reference, year, prices and the rest are optional.',
+      enter='sheet'),
+    S('04-06-01-import-stock.png', 0, [3, 62.4, 94, 3.8], 'A header row and at least one watch.',
+      'You need a header row and at least one watch. Until then, the import button stays disabled.'),
+    S('04-07-01-preview-inventory-csv.png', 0, [3, 39.6, 94, 18], 'Two watches pasted in.',
+      'Here, two watches have been pasted in: a Rolex Daytona and a Patek Philippe Aquanaut.', enter='fade'),
+    S('04-07-01-preview-inventory-csv.png', 0, [3, 62.5, 94, 15.6], 'The preview checks every row.',
+      'The preview checks every row before anything is saved. Both rows are ready.'),
+    S('04-07-01-preview-inventory-csv.png', 0, [3, 90.5, 94, 5], 'Tap Import 2 watches.',
+      'Tap Import two watches.', tap=[50, 93], tap_delay=0.3),
+    S('04-08-01-inventory-import-complete.png', 0, [3, 15.2, 94, 4], 'Two created, none skipped.',
+      'Talia confirms the result: two created and none skipped. Import more, or tap Done.', enter='fade'),
+])
+
+if __name__ == '__main__':
+    for n in ('sales', 'inventory', 'import_csv'):
+        sp = json.load(open(f'{n}.json'))
+        print(n, len(sp['scenes']), 'scenes, est', round(sum(s['speech'] for s in sp['scenes']), 1), 's speech')

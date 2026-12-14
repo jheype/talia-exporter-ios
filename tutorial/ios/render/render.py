@@ -144,7 +144,7 @@ _BAR_CACHE = {}
 
 def bar_masks(bar):
     """(exclusion mask for page content, alpha for the bar sprite) for a floating bar rect in px."""
-    key = tuple(bar['rect']) + (bar['radius'], bar['pad'])
+    key = tuple(bar['rect']) + (bar['radius'], bar['pad'], bar.get('to_bottom', True))
     if key not in _BAR_CACHE:
         x0, y0, x1, y1 = bar['rect']
         S = 2
@@ -153,7 +153,8 @@ def bar_masks(bar):
         alpha = np.asarray(m.resize((PW, PH), Image.LANCZOS), np.float32) / 255.0
         pad = bar['pad']
         e = Image.new('L', (PW, PH), 0)
-        ImageDraw.Draw(e).rounded_rectangle([x0 - pad, y0 - pad, x1 + pad, PH], bar['radius'] + pad, fill=255)
+        ImageDraw.Draw(e).rounded_rectangle([x0 - pad, y0 - pad, x1 + pad, PH if bar.get('to_bottom', True) else y1 + pad],
+                                            bar['radius'] + pad, fill=255)
         excl = np.asarray(e, np.uint8) > 0
         # sprite alpha includes the bar's soft shadow so it sits on any content
         sh = cv2.GaussianBlur(alpha, (0, 0), 14)
@@ -170,10 +171,13 @@ def scroll_compose(old, new, delta, p, fixed_top, bar=None):
     ys = np.round(vtop + np.arange(PH)).astype(np.int64)
     out = np.empty((PH, PW, 3), np.uint8)
     out[:] = PAGE.astype(np.uint8)
-    if bar:
-        excl, alpha, shadow = bar_masks(bar)
-    else:
-        excl = np.zeros((PH, PW), bool)
+    bars = bar if isinstance(bar, list) else ([bar] if bar else [])
+    excl = np.zeros((PH, PW), bool)
+    alpha = np.zeros((PH, PW), np.float32)
+    shadow = np.zeros((PH, PW), np.float32)
+    for b in bars:
+        e, a, sh = bar_masks(b)
+        excl |= e; alpha = np.maximum(alpha, a); shadow = np.maximum(shadow, sh)
     for cap, rows in ((old, ys), (new, ys - delta)):
         okr = (rows >= fixed_top) & (rows < PH)
         idx = np.where(okr)[0]
@@ -186,7 +190,7 @@ def scroll_compose(old, new, delta, p, fixed_top, bar=None):
         out[idx] = dst
     if fixed_top:
         out[:fixed_top] = (old[:fixed_top].astype(np.float32) * (1 - p) + new[:fixed_top].astype(np.float32) * p).astype(np.uint8)
-    if bar:
+    if bars:
         o = out.astype(np.float32)
         o *= (1 - (shadow * 0.10)[..., None])
         sprite = new.astype(np.float32)
@@ -201,6 +205,20 @@ def sheet_compose(old, new, p):
     if y < PH:
         out[y:] = new[:PH - y]
     return out
+
+
+def sheet_close_compose(old, new, p, sheet_top_pct):
+    """A bottom sheet (in old, from sheet_top_pct down) slides away; the screen behind brightens."""
+    e = ease(p)
+    top = int(sheet_top_pct / 100 * PH)
+    out = new.astype(np.float32)
+    behind = old[:top].astype(np.float32)
+    out[:top] = behind * (1 - e) + out[:top] * e      # scrim lifts
+    sheet = old[top:]
+    y = top + int(round((PH - top) * e))
+    if y < PH:
+        out[y:] = sheet[:PH - y]
+    return out.astype(np.uint8)
 
 
 def ring_layers(box, alpha_ring):
@@ -305,6 +323,10 @@ def render(spec, out_path, preview_times=None):
             kind = sc.get('enter', 'scroll')
             if kind == 'sheet':
                 content = sheet_compose(prev['img'], sc['img'], local / sc['trans'])
+            elif kind == 'sheet_close':
+                content = sheet_close_compose(prev['img'], sc['img'], local / sc['trans'], sc.get('sheet_top', 40))
+            elif kind == 'fade':
+                content = (prev['img'].astype(np.float32) * (1 - p) + sc['img'].astype(np.float32) * p).astype(np.uint8)
             else:
                 delta = int(round((sc['y'] - prev['y']) * SCALE_PT))
                 content = scroll_compose(prev['img'], sc['img'], delta, p,
@@ -341,11 +363,16 @@ def render(spec, out_path, preview_times=None):
         # ---- tap ----
         if sc.get('tap') and not (sc['trans'] and local < sc['trans']):
             tt = local - sc['tap_at_local']
-            if -0.25 < tt < 0.9:
+            if -0.25 < tt < 0.9 + (0.75 if sc.get('hold') else 0):
                 tx, ty = sc['tap'][0] / 100 * PW, sc['tap'][1] / 100 * PH
                 yy, xx = np.ogrid[0:PH, 0:PW]
                 d = np.sqrt((xx - tx) ** 2 + (yy - ty) ** 2)
                 # finger dot: appears, presses (shrinks), lifts
+                hold = 0.75 if sc.get('hold') else 0.0
+                if hold and 0.12 <= tt < 0.12 + hold:
+                    tt = 0.11                      # keep the finger pressed down
+                elif hold and tt >= 0.12 + hold:
+                    tt -= hold
                 if tt < 0:
                     r, a = 40, ease((tt + 0.25) / 0.25) * 0.55
                 elif tt < 0.12:

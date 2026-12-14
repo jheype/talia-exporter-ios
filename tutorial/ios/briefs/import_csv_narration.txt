@@ -1,0 +1,17 @@
+To import stock, press and hold the plus button.
+
+Quick add lets you add a watch, take a quick photo, or import a CSV file.
+
+Tap Import CSV.
+
+Choose a CSV file, or paste the rows in. Brand and model are required. Reference, year, prices and the rest are optional.
+
+You need a header row and at least one watch. Until then, the import button stays disabled.
+
+Here, two watches have been pasted in: a Rolex Daytona and a Patek Philippe Aquanaut.
+
+The preview checks every row before anything is saved. Both rows are ready.
+
+Tap Import two watches.
+
+Talia confirms the result: two created and none skipped. Import more, or tap Done.

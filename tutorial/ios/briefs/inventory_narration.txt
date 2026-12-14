@@ -1,0 +1,19 @@
+Inventory lists every watch in your stock. Search by brand, model or reference to find one quickly.
+
+The tabs switch between your inventory, valuations, repairs and accessories.
+
+Watches you have viewed are saved for seven days, so you can check them without signal. Download for offline saves the full list.
+
+The summary shows how many watches you hold, their value and how many are available.
+
+Each watch shows its asking price, what it cost, its status and how many days it has been in stock.
+
+Tap Filters to narrow the list.
+
+Filter by status, condition, type, ownership, who bought it, and when it was bought or sold. Tap Done to apply.
+
+To change the order, tap the sort line above the list.
+
+Sort by brand, days in stock, date added, asking price or purchase price.
+
+Press and hold any watch for quick actions: view details, log a sale, edit, share a photo or mark it reserved.

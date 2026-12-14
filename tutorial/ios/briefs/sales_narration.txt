@@ -1,0 +1,29 @@
+Sales performance shows how your business is selling. Choose the period at the top: seven days, thirty days, ninety days, month to date or year to date.
+
+The main chart shows your revenue for the period, with the previous period underneath for comparison.
+
+Tap All Team to see the figures for one person.
+
+Pick a team member, or keep the whole team.
+
+Tap Sales volume to count sales instead of revenue.
+
+Now the chart counts sales: eight in the last thirty days, up on the period before.
+
+Below, gross margin and average sale, each compared with the previous thirty days.
+
+Time and sales compares your latest sales with the current trade price: above, at or below.
+
+Choose Above to keep only the sales made above trade. Clear trade filter brings back the whole list.
+
+Tap a sale to see what it sold for, how long it took to sell, and the trade price it was compared with.
+
+Business snapshot shows the value of your stock and the money still owed to you.
+
+Financial history charts net profit, stock value or revenue over time.
+
+Client analytics ranks your clients by what they spent this month.
+
+Market analytics follows the average price for each brand, matched against trade.
+
+And top performers shows who on your team sold the most.
