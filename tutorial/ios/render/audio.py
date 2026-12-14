@@ -10,6 +10,7 @@ import json, re, subprocess, sys
 import numpy as np
 
 SR = 48000
+FORCED = None
 
 
 def decode(path):
@@ -35,7 +36,14 @@ def split_lines(x, n, texts=None):
             runs.append((start, i)); start = None
     first = int(np.argmax(voiced)); last = len(voiced) - int(np.argmax(voiced[::-1]))
     cands = [(a, b) for a, b in runs if a > first and b < last and (b - a) * 0.02 >= 0.12]
-    if texts is None:
+    if FORCED:
+        # cut points pinned by hand (seconds): use the pause that contains each
+        cuts = []
+        for t in FORCED:
+            f = t / 0.02
+            r = min(cands, key=lambda ab: 0 if ab[0] - 2 <= f <= ab[1] + 2 else min(abs(ab[0] - f), abs(ab[1] - f)))
+            cuts.append(r)
+    elif texts is None:
         cands.sort(key=lambda r: r[1] - r[0], reverse=True)
         cuts = sorted(cands[:n - 1])
     else:
@@ -98,6 +106,8 @@ def click():
 def main():
     spec = json.load(open(sys.argv[1]))
     x = decode(sys.argv[2])
+    global FORCED
+    FORCED = spec.get('cuts')
     peak = np.abs(x).max() or 1
     segs, gaps = split_lines(x, len(spec['scenes']), [sc['narration'] for sc in spec['scenes']])
     for sc, seg in zip(spec['scenes'], segs):

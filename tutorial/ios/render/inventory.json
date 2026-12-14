@@ -1,0 +1,334 @@
+{
+ "frames_dir": "/home/claude/ios-tut/src/shots/04-Inventory",
+ "title": "Inventory",
+ "kicker": "TALIA APP TUTORIAL",
+ "chip_label": "INVENTORY",
+ "next": "Import stock from a CSV",
+ "gap": 0.35,
+ "scenes": [
+  {
+   "frame": "04-01-01-stock-list.png",
+   "y": 0,
+   "box": [
+    4,
+    6.6,
+    91.5,
+    5
+   ],
+   "caption": "Search your stock, or open Filters.",
+   "narration": "Inventory lists every watch in your stock. Search by brand, model or reference to find one quickly.",
+   "fixed_top": 18.5,
+   "bar": [
+    {
+     "rect": [
+      30,
+      1443,
+      730,
+      1582
+     ],
+     "radius": 69,
+     "pad": 34
+    },
+    {
+     "rect": [
+      633,
+      1355,
+      731,
+      1425
+     ],
+     "radius": 35,
+     "pad": 10,
+     "to_bottom": false
+    }
+   ],
+   "speech": 6.54
+  },
+  {
+   "frame": "04-01-01-stock-list.png",
+   "y": 0,
+   "box": [
+    4,
+    18.6,
+    91.5,
+    4.6
+   ],
+   "caption": "Inventory, valuations, repairs, accessories.",
+   "narration": "The tabs switch between your inventory, valuations, repairs and accessories.",
+   "fixed_top": 18.5,
+   "bar": [
+    {
+     "rect": [
+      30,
+      1443,
+      730,
+      1582
+     ],
+     "radius": 69,
+     "pad": 34
+    },
+    {
+     "rect": [
+      633,
+      1355,
+      731,
+      1425
+     ],
+     "radius": 35,
+     "pad": 10,
+     "to_bottom": false
+    }
+   ],
+   "speech": 3.85
+  },
+  {
+   "frame": "04-01-01-stock-list.png",
+   "y": 0,
+   "box": [
+    4,
+    24.6,
+    91.5,
+    18.3
+   ],
+   "caption": "Your stock, even without signal.",
+   "narration": "Watches you have viewed are saved for seven days, so you can check them without signal. Download for offline saves the full list.",
+   "fixed_top": 18.5,
+   "bar": [
+    {
+     "rect": [
+      30,
+      1443,
+      730,
+      1582
+     ],
+     "radius": 69,
+     "pad": 34
+    },
+    {
+     "rect": [
+      633,
+      1355,
+      731,
+      1425
+     ],
+     "radius": 35,
+     "pad": 10,
+     "to_bottom": false
+    }
+   ],
+   "speech": 8.85
+  },
+  {
+   "frame": "04-01-01-stock-list.png",
+   "y": 0,
+   "box": [
+    4,
+    43.9,
+    91.5,
+    8.3
+   ],
+   "caption": "Stock, value and what is available.",
+   "narration": "The summary shows how many watches you hold, their value and how many are available.",
+   "fixed_top": 18.5,
+   "bar": [
+    {
+     "rect": [
+      30,
+      1443,
+      730,
+      1582
+     ],
+     "radius": 69,
+     "pad": 34
+    },
+    {
+     "rect": [
+      633,
+      1355,
+      731,
+      1425
+     ],
+     "radius": 35,
+     "pad": 10,
+     "to_bottom": false
+    }
+   ],
+   "speech": 5.77
+  },
+  {
+   "frame": "04-01-02-stock-list.png",
+   "y": 309,
+   "box": [
+    4,
+    23.2,
+    92,
+    14.6
+   ],
+   "caption": "Price, cost and days in stock.",
+   "narration": "Each watch shows its asking price, what it cost, its status and how many days it has been in stock.",
+   "fixed_top": 18.5,
+   "bar": [
+    {
+     "rect": [
+      30,
+      1443,
+      730,
+      1582
+     ],
+     "radius": 69,
+     "pad": 34
+    },
+    {
+     "rect": [
+      633,
+      1355,
+      731,
+      1425
+     ],
+     "radius": 35,
+     "pad": 10,
+     "to_bottom": false
+    }
+   ],
+   "speech": 7.69
+  },
+  {
+   "frame": "04-01-02-stock-list.png",
+   "y": 309,
+   "box": [
+    74,
+    6.6,
+    21.5,
+    5
+   ],
+   "caption": "Tap Filters.",
+   "narration": "Tap Filters to narrow the list.",
+   "tap": [
+    85,
+    9.1
+   ],
+   "tap_delay": 0.5,
+   "fixed_top": 18.5,
+   "bar": [
+    {
+     "rect": [
+      30,
+      1443,
+      730,
+      1582
+     ],
+     "radius": 69,
+     "pad": 34
+    },
+    {
+     "rect": [
+      633,
+      1355,
+      731,
+      1425
+     ],
+     "radius": 35,
+     "pad": 10,
+     "to_bottom": false
+    }
+   ],
+   "speech": 2.31
+  },
+  {
+   "frame": "04-02-01-stock-filters.png",
+   "y": 0,
+   "box": [
+    3,
+    22,
+    94,
+    39.5
+   ],
+   "caption": "Status, condition, type and more.",
+   "narration": "Filter by status, condition, type, ownership, who bought it, and when it was bought or sold. Tap Done to apply.",
+   "enter": "sheet",
+   "speech": 7.69
+  },
+  {
+   "frame": "04-01-01-stock-list.png",
+   "y": 0,
+   "box": [
+    4,
+    52.7,
+    46,
+    3
+   ],
+   "caption": "Tap the sort line to reorder.",
+   "narration": "To change the order, tap the sort line above the list.",
+   "enter": "sheet_close",
+   "sheet_top": 15,
+   "tap": [
+    22,
+    54.2
+   ],
+   "tap_delay": 0.9,
+   "fixed_top": 18.5,
+   "bar": [
+    {
+     "rect": [
+      30,
+      1443,
+      730,
+      1582
+     ],
+     "radius": 69,
+     "pad": 34
+    },
+    {
+     "rect": [
+      633,
+      1355,
+      731,
+      1425
+     ],
+     "radius": 35,
+     "pad": 10,
+     "to_bottom": false
+    }
+   ],
+   "speech": 4.23
+  },
+  {
+   "frame": "04-03-01-sort-stock.png",
+   "y": 0,
+   "box": [
+    3,
+    49.5,
+    94,
+    38.5
+   ],
+   "caption": "Sort by age, date or price.",
+   "narration": "Sort by brand, days in stock, date added, asking price or purchase price.",
+   "enter": "sheet",
+   "speech": 5.0
+  },
+  {
+   "frame": "04-09-01-watch-actions.png",
+   "y": 0,
+   "box": [
+    3,
+    60.5,
+    94,
+    33.5
+   ],
+   "caption": "Press and hold a watch for actions.",
+   "narration": "Press and hold any watch for quick actions: view details, log a sale, edit, share a photo or mark it reserved.",
+   "enter": "sheet",
+   "speech": 8.08
+  }
+ ],
+ "cuts": [
+  6.72,
+  12.32,
+  20.68,
+  26.0,
+  32.6,
+  35.26,
+  43.82,
+  48.98,
+  53.44
+ ]
+}
