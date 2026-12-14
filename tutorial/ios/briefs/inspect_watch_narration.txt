@@ -1,0 +1,23 @@
+Open any watch in your inventory to see everything about it in one place.
+
+At the top: the purchase price, the total cost, the trade price and the retail price.
+
+The tabs cover the overview, photos, notes, documents, e-signatures, sales and more.
+
+The bar at the bottom stays with you: log a sale, edit, send, or add.
+
+The overview lists the details: prices, year, serial, ownership, stock number, and who it was bought from, and by.
+
+Below are the specifications. Tap the pencil next to any field to edit it.
+
+Cost breakdown shows the purchase price and the landed cost. Add records any extra costs.
+
+You can send the watch for polish, lend it on memo, and record its Watch Register check.
+
+Tap Photos to see the watch's pictures.
+
+Stock photos are your own record of the watch. Take a photo, or add some from your library.
+
+Tap any photo to view it full screen.
+
+Listing photos are what buyers see on the Exchange, eBay, Chrono24 and your website. Until you add some, listings use your stock photos.

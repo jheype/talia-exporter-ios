@@ -188,3 +188,82 @@ manual = spec('manual_entry', 'Enter a reference manually', 'MANUAL', 'Review co
       'Finally, add the reference number if you have it, or tap Skip. The remaining steps are the same as adding from the catalogue.',
       enter='fade'),
 ])
+
+
+# ---- Tutorials 9-11 ----
+consign = spec('consignment', 'Consignment terms', 'CONSIGN', 'Register a piece of jewellery', '05-Add-watch', [
+    S('05-01-01-choose-ownership.png', 0, [5.5, 38.2, 89, 10.6], 'Choose Consignment.',
+      'When a client still owns the watch you are selling, choose Consignment.', tap=[45, 43.5], tap_delay=1.8),
+    S('05-21-01-choose-consignor.png', 0, [5.5, 23, 89, 8], 'Who owns the watch.',
+      'Then choose the consignment client: the person who owns the watch, and who will be paid when it sells.', enter='fade'),
+    S('05-22-01-consignment-terms.png', 0, [5.5, 20, 89, 24.6], 'How is your cut priced?',
+      "On the price step, choose how your cut is priced: a percentage of the sale, a flat fee, or the consignor's price, where you keep everything above it.",
+      enter='fade'),
+    S('05-22-01-consignment-terms.png', 0, [5.5, 45.8, 89, 10], 'Set your fee.',
+      'Here, your fee is ten per cent of the sale price.', **wiz),
+    S('05-22-02-consignment-terms.png', 343, [5.5, 48.8, 89, 6.8], 'See exactly what you keep.',
+      'Talia shows exactly what you keep. At twenty-three thousand five hundred pounds, your cut is two thousand three hundred and fifty, and the consignor gets the rest.',
+      **wiz),
+    S('05-22-02-consignment-terms.png', 343, [5.5, 56.3, 89, 10.5], 'What the consignor paid, for reference.',
+      'You can also note what the consignor originally paid. It is for reference only, and does not change your cut.', **wiz),
+    S('05-23-01-review-consignment.png', 0, [5.5, 20, 89, 44.2], 'Review, then add to inventory.',
+      'Review the details, then tap Add to inventory.', enter='fade', tap=[50, 93], tap_delay=2.0),
+])
+
+JW = dict(fixed_top=18.5, bar=[FOOT])
+jewel = spec('jewellery', 'Register jewellery', 'JEWELLERY', 'Inspect a watch and its photos', '05-Add-watch', [
+    S('05-05-01-choose-entry-method.png', 0, [50.5, 20.8, 43.5, 4.8], 'Choose Jewellery.',
+      'To add a piece of jewellery, start adding stock as usual, then switch to Jewellery on the selection step.',
+      tap=[72, 23], tap_delay=3.2),
+    S('05-24-01-jewellery-piece.png', 0, [3.5, 24.5, 93, 27.5], 'What is the piece?',
+      'Choose the type of piece, give it a title, and add the maker, or leave it blank if it is unsigned.', enter='fade'),
+    S('05-25-01-jewellery-details.png', 0, [5, 24, 90, 22.5], 'New or used?',
+      'Choose its condition: new, or used.', enter='fade', **JW),
+    S('05-25-01-jewellery-details.png', 0, [5, 48.3, 90, 32.5], 'Metal, purity and weight.',
+      'Add the metal, its purity, and the weight in grams.', **JW),
+    S('05-25-02-jewellery-details.png', 338, [3.5, 45.3, 93, 39.5], 'The main stone.',
+      'Then describe the main stone: the stone itself, its carat, colour, clarity and cut.', **JW),
+    S('05-25-04-jewellery-details.png', 1013, [3.5, 22, 93, 54], 'Certificate, size and hallmark.',
+      'Add any side stones, the lab certificate and its number, the ring size or length, and the hallmark.', **JW),
+    S('05-26-01-jewellery-pricing.png', 0, [3.5, 19, 93, 39.5], 'Cost, asking and trade prices.',
+      'Set the currency, what you paid, the asking price, and the trade asking price.', enter='fade', **JW),
+    S('05-26-02-jewellery-pricing.png', 222, [4, 66, 92, 9.3], 'Listing it? Turn this on.',
+      'Turn this on if you will list the piece on your website or the Talia marketplace. If not, a photo is optional.', **JW),
+    S('05-27-01-jewellery-photo.png', 0, [3.5, 19.8, 93, 14], 'Photos are optional here.',
+      'Because this piece will not be listed, photos are optional. You can still take or choose some.', enter='fade'),
+    S('05-28-01-jewellery-notes.png', 0, [3.5, 19.8, 93, 15], 'Notes for your team.',
+      'Add any notes, such as the presentation box it comes with.', enter='fade'),
+    S('05-29-01-jewellery-review.png', 0, [3.5, 19.5, 93, 45.5], 'Review the piece.',
+      'Review the piece. Add to inventory saves it to your stock.', enter='fade'),
+])
+
+ABAR = {'rect': [25, 1468, 735, 1576], 'radius': 54, 'pad': 20}
+WP = dict(fixed_top=11.1, bar=[ABAR])
+inspect = spec('inspect_watch', 'A watch and its photos', 'WATCH', 'Add a cost to a watch', '06-Watch', [
+    S('06-01-01-watch-overview.png', 0, [3, 45, 94, 9.8], 'Open any watch from your inventory.',
+      'Open any watch in your inventory to see everything about it in one place.', **WP),
+    S('06-01-01-watch-overview.png', 0, [3, 58, 94, 16.5], 'Purchase, total cost, trade and retail.',
+      'At the top: the purchase price, the total cost, the trade price and the retail price.', **WP),
+    S('06-01-01-watch-overview.png', 0, [3, 76.3, 94, 3.8], 'Overview, photos, notes, documents and more.',
+      'The tabs cover the overview, photos, notes, documents, e-signatures, sales and more.', **WP),
+    S('06-01-01-watch-overview.png', 0, [3, 89.2, 94, 6.6], 'Log a sale, edit, send or add.',
+      'The bar at the bottom stays with you: log a sale, edit, send, or add.', **WP),
+    S('06-01-02-watch-overview.png', 538, [3, 26, 94, 22], 'Prices, serial, ownership and who bought it.',
+      'The overview lists the details: prices, year, serial, ownership, stock number, and who it was bought from, and by.', **WP),
+    S('06-01-02-watch-overview.png', 538, [3, 51.8, 94, 37], 'Specifications you can edit.',
+      'Below are the specifications. Tap the pencil next to any field to edit it.', **WP),
+    S('06-01-03-watch-overview.png', 1076, [3, 42, 94, 14.2], 'Cost breakdown.',
+      'Cost breakdown shows the purchase price and the landed cost. Add records any extra costs.', enter='fade'),
+    S('06-01-03-watch-overview.png', 1076, [3, 57.8, 94, 27.8], 'Polish, memo and Watch Register.',
+      'You can send the watch for polish, lend it on memo, and record its Watch Register check.'),
+    S('06-02-01-photos.png', 0, [3, 76.3, 94, 3.8], 'Tap Photos.',
+      "Tap Photos to see the watch's pictures.", enter='fade', tap=[28, 78.1], tap_delay=0.3, **WP),
+    S('06-02-02-photos.png', 272, [3, 51.4, 94, 33.5], 'Stock photos are your own record.',
+      'Stock photos are your own record of the watch. Take a photo, or add some from your library.',
+      tap=[25.6, 73.9], tap_delay=5.2, **WP),
+    S('06-03-01-open-stock-photo.png', 0, [3, 9, 94, 85.5], 'View any photo full screen.',
+      'Tap any photo to view it full screen.', enter='fade'),
+    S('06-04-01-listing-photos.png', 211, [3, 58.3, 94, 15.8], 'Listing photos are what buyers see.',
+      'Listing photos are what buyers see on the Exchange, eBay, Chrono24 and your website. Until you add some, listings use your stock photos.',
+      enter='fade'),
+])

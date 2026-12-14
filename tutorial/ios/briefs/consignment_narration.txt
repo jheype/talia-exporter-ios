@@ -1,0 +1,13 @@
+When a client still owns the watch you are selling, choose Consignment.
+
+Then choose the consignment client: the person who owns the watch, and who will be paid when it sells.
+
+On the price step, choose how your cut is priced: a percentage of the sale, a flat fee, or the consignor's price, where you keep everything above it.
+
+Here, your fee is ten per cent of the sale price.
+
+Talia shows exactly what you keep. At twenty-three thousand five hundred pounds, your cut is two thousand three hundred and fifty, and the consignor gets the rest.
+
+You can also note what the consignor originally paid. It is for reference only, and does not change your cut.
+
+Review the details, then tap Add to inventory.

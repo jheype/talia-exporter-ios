@@ -1,0 +1,21 @@
+To add a piece of jewellery, start adding stock as usual, then switch to Jewellery on the selection step.
+
+Choose the type of piece, give it a title, and add the maker, or leave it blank if it is unsigned.
+
+Choose its condition: new, or used.
+
+Add the metal, its purity, and the weight in grams.
+
+Then describe the main stone: the stone itself, its carat, colour, clarity and cut.
+
+Add any side stones, the lab certificate and its number, the ring size or length, and the hallmark.
+
+Set the currency, what you paid, the asking price, and the trade asking price.
+
+Turn this on if you will list the piece on your website or the Talia marketplace. If not, a photo is optional.
+
+Because this piece will not be listed, photos are optional. You can still take or choose some.
+
+Add any notes, such as the presentation box it comes with.
+
+Review the piece. Add to inventory saves it to your stock.
