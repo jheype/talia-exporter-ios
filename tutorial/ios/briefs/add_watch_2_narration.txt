@@ -10,7 +10,7 @@ Optionally, record how you paid: cash, crypto or bank transfer.
 
 If you will list the watch on eBay, Chrono24 or the Talia marketplace, turn this on, and a photo becomes required.
 
-Add photos with the camera, or choose them from your library. The first one becomes the cover.
+Take photos, or choose several from your library, and crop or rotate each one before uploading.
 
 Add any notes, such as how the watch arrived.
 

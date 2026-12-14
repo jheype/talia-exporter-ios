@@ -6,7 +6,7 @@ Next, find who you bought it from. Search your clients, or add a new one.
 
 The seller is now set. Tap the card to change it.
 
-Optionally, choose which teammate bought it, and the date. You can skip this step.
+Optionally, choose which teammate logged the purchase, and the date it was bought. You can skip this step.
 
 Choose how to add the watch: from the catalogue of more than sixty-two thousand watches, or by manual entry.
 
