@@ -1,0 +1,254 @@
+{
+ "frames_dir": "/home/claude/ios-tut/src/shots/05-Add-watch",
+ "title": "Register jewellery",
+ "kicker": "TALIA APP TUTORIAL",
+ "chip_label": "JEWELLERY",
+ "next": "Record a fully paid sale",
+ "gap": 0.35,
+ "scenes": [
+  {
+   "frame": "05-05-01-choose-entry-method.png",
+   "y": 0,
+   "box": [
+    50.5,
+    20.8,
+    43.5,
+    4.8
+   ],
+   "caption": "Choose Jewellery.",
+   "narration": "To add a piece of jewellery, start adding stock as usual, then switch to Jewellery on the selection step.",
+   "tap": [
+    72,
+    23
+   ],
+   "tap_delay": 3.2,
+   "speech": 7.31
+  },
+  {
+   "frame": "05-24-01-jewellery-piece.png",
+   "y": 0,
+   "box": [
+    3.5,
+    24.5,
+    93,
+    27.5
+   ],
+   "caption": "What is the piece?",
+   "narration": "Choose the type of piece, give it a title, and add the maker, or leave it blank if it is unsigned.",
+   "enter": "fade",
+   "speech": 8.08
+  },
+  {
+   "frame": "05-25-01-jewellery-details.png",
+   "y": 0,
+   "box": [
+    5,
+    24,
+    90,
+    22.5
+   ],
+   "caption": "New or used?",
+   "narration": "Choose its condition: new, or used.",
+   "enter": "fade",
+   "fixed_top": 18.5,
+   "bar": [
+    {
+     "rect": [
+      0,
+      1456,
+      760,
+      1645
+     ],
+     "radius": 0,
+     "pad": 0
+    }
+   ],
+   "speech": 2.31
+  },
+  {
+   "frame": "05-25-01-jewellery-details.png",
+   "y": 0,
+   "box": [
+    5,
+    48.3,
+    90,
+    32.5
+   ],
+   "caption": "Metal, purity and weight.",
+   "narration": "Add the metal, its purity, and the weight in grams.",
+   "fixed_top": 18.5,
+   "bar": [
+    {
+     "rect": [
+      0,
+      1456,
+      760,
+      1645
+     ],
+     "radius": 0,
+     "pad": 0
+    }
+   ],
+   "speech": 3.85
+  },
+  {
+   "frame": "05-25-02-jewellery-details.png",
+   "y": 338,
+   "box": [
+    3.5,
+    45.3,
+    93,
+    39.5
+   ],
+   "caption": "The main stone.",
+   "narration": "Then describe the main stone: the stone itself, its carat, colour, clarity and cut.",
+   "fixed_top": 18.5,
+   "bar": [
+    {
+     "rect": [
+      0,
+      1456,
+      760,
+      1645
+     ],
+     "radius": 0,
+     "pad": 0
+    }
+   ],
+   "speech": 5.38
+  },
+  {
+   "frame": "05-25-04-jewellery-details.png",
+   "y": 1013,
+   "box": [
+    3.5,
+    22,
+    93,
+    54
+   ],
+   "caption": "Certificate, size and hallmark.",
+   "narration": "Add any side stones, the lab certificate and its number, the ring size or length, and the hallmark.",
+   "fixed_top": 18.5,
+   "bar": [
+    {
+     "rect": [
+      0,
+      1456,
+      760,
+      1645
+     ],
+     "radius": 0,
+     "pad": 0
+    }
+   ],
+   "speech": 6.92
+  },
+  {
+   "frame": "05-26-01-jewellery-pricing.png",
+   "y": 0,
+   "box": [
+    3.5,
+    19,
+    93,
+    39.5
+   ],
+   "caption": "Cost, asking and trade prices.",
+   "narration": "Set the currency, what you paid, the asking price, and the trade asking price.",
+   "enter": "fade",
+   "fixed_top": 18.5,
+   "bar": [
+    {
+     "rect": [
+      0,
+      1456,
+      760,
+      1645
+     ],
+     "radius": 0,
+     "pad": 0
+    }
+   ],
+   "speech": 5.38
+  },
+  {
+   "frame": "05-26-02-jewellery-pricing.png",
+   "y": 222,
+   "box": [
+    4,
+    66,
+    92,
+    9.3
+   ],
+   "caption": "Listing it? Turn this on.",
+   "narration": "Turn this on if you will list the piece on your website or the Talia marketplace. If not, a photo is optional.",
+   "fixed_top": 18.5,
+   "bar": [
+    {
+     "rect": [
+      0,
+      1456,
+      760,
+      1645
+     ],
+     "radius": 0,
+     "pad": 0
+    }
+   ],
+   "speech": 8.46
+  },
+  {
+   "frame": "05-27-01-jewellery-photo.png",
+   "y": 0,
+   "box": [
+    3.5,
+    19.8,
+    93,
+    14
+   ],
+   "caption": "Photos are optional here.",
+   "narration": "Because this piece will not be listed, photos are optional. You can still take or choose some.",
+   "enter": "fade",
+   "speech": 6.54
+  },
+  {
+   "frame": "05-28-01-jewellery-notes.png",
+   "y": 0,
+   "box": [
+    3.5,
+    19.8,
+    93,
+    15
+   ],
+   "caption": "Notes for your team.",
+   "narration": "Add any notes, such as the presentation box it comes with.",
+   "enter": "fade",
+   "speech": 4.23
+  },
+  {
+   "frame": "05-29-01-jewellery-review.png",
+   "y": 0,
+   "box": [
+    3.5,
+    19.5,
+    93,
+    45.5
+   ],
+   "caption": "Review the piece.",
+   "narration": "Review the piece. Add to inventory saves it to your stock.",
+   "enter": "fade",
+   "speech": 4.23
+  }
+ ],
+ "cuts": [
+  6.36,
+  12.87,
+  16.14,
+  20.15,
+  27.26,
+  34.37,
+  40.05,
+  47.18,
+  53.14,
+  56.95
+ ]
+}

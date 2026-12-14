@@ -211,7 +211,7 @@ consign = spec('consignment', 'Consignment terms', 'CONSIGN', 'Register a piece 
 ])
 
 JW = dict(fixed_top=18.5, bar=[FOOT])
-jewel = spec('jewellery', 'Register jewellery', 'JEWELLERY', 'Inspect a watch and its photos', '05-Add-watch', [
+jewel = spec('jewellery', 'Register jewellery', 'JEWELLERY', 'Record a fully paid sale', '05-Add-watch', [
     S('05-05-01-choose-entry-method.png', 0, [50.5, 20.8, 43.5, 4.8], 'Choose Jewellery.',
       'To add a piece of jewellery, start adding stock as usual, then switch to Jewellery on the selection step.',
       tap=[72, 23], tap_delay=3.2),
@@ -235,7 +235,7 @@ jewel = spec('jewellery', 'Register jewellery', 'JEWELLERY', 'Inspect a watch an
       'Add any notes, such as the presentation box it comes with.', enter='fade'),
     S('05-29-01-jewellery-review.png', 0, [3.5, 19.5, 93, 45.5], 'Review the piece.',
       'Review the piece. Add to inventory saves it to your stock.', enter='fade'),
-])
+], cuts=[6.36, 12.87, 16.14, 20.15, 27.26, 34.37, 40.05, 47.18, 53.14, 56.95])
 
 ABAR = {'rect': [25, 1468, 735, 1576], 'radius': 54, 'pad': 20}
 WP = dict(fixed_top=11.1, bar=[ABAR])
