@@ -1,0 +1,204 @@
+{
+ "frames_dir": "/home/claude/ios-tut/src/shots/05-Add-watch",
+ "title": "Add a watch \u00b7 Part 1",
+ "kicker": "TALIA APP TUTORIAL",
+ "chip_label": "ADD WATCH",
+ "next": "Add a watch \u00b7 Part 2",
+ "gap": 0.35,
+ "scenes": [
+  {
+   "frame": "../04-Inventory/04-01-01-stock-list.png",
+   "y": 0,
+   "box": [
+    82,
+    81.6,
+    15,
+    5.8
+   ],
+   "caption": "Tap the plus button.",
+   "narration": "To add a watch, open Inventory and tap the plus button.",
+   "tap": [
+    89.7,
+    84.5
+   ],
+   "tap_delay": 1.2,
+   "fixed_top": 18.5,
+   "bar": [
+    {
+     "rect": [
+      30,
+      1443,
+      730,
+      1582
+     ],
+     "radius": 69,
+     "pad": 34
+    },
+    {
+     "rect": [
+      633,
+      1355,
+      731,
+      1425
+     ],
+     "radius": 35,
+     "pad": 10,
+     "to_bottom": false
+    }
+   ],
+   "speech": 4.23
+  },
+  {
+   "frame": "05-01-01-choose-ownership.png",
+   "y": 0,
+   "box": [
+    5,
+    25.5,
+    90,
+    23.5
+   ],
+   "caption": "Owned or consignment?",
+   "narration": "First, say how you acquired the watch: owned, because you bought it, or on consignment, when the client still owns it.",
+   "enter": "sheet",
+   "speech": 8.08
+  },
+  {
+   "frame": "05-03-01-find-the-seller.png",
+   "y": 0,
+   "box": [
+    3,
+    12,
+    94,
+    57
+   ],
+   "caption": "Find the seller, or add a new client.",
+   "narration": "Next, find who you bought it from. Search your clients, or add a new one.",
+   "enter": "fade",
+   "speech": 5.77
+  },
+  {
+   "frame": "05-02-01-seller-selected.png",
+   "y": 0,
+   "box": [
+    5,
+    23,
+    90,
+    8
+   ],
+   "caption": "The seller is set.",
+   "narration": "The seller is now set. Tap the card to change it.",
+   "enter": "fade",
+   "speech": 4.23
+  },
+  {
+   "frame": "05-04-01-choose-staff-member.png",
+   "y": 0,
+   "box": [
+    5,
+    20.5,
+    90,
+    39
+   ],
+   "caption": "Who logged it, and when.",
+   "narration": "Optionally, choose which teammate logged the purchase, and the date it was bought. You can skip this step.",
+   "enter": "fade",
+   "speech": 6.92
+  },
+  {
+   "frame": "05-05-01-choose-entry-method.png",
+   "y": 0,
+   "box": [
+    5,
+    32.3,
+    90,
+    27.5
+   ],
+   "caption": "From the catalogue, or by hand.",
+   "narration": "Choose how to add the watch: from the catalogue of more than sixty-two thousand watches, or by manual entry.",
+   "enter": "fade",
+   "tap": [
+    45,
+    38.5
+   ],
+   "tap_delay": 3.0,
+   "speech": 7.31
+  },
+  {
+   "frame": "05-06-01-look-up-a-reference.png",
+   "y": 0,
+   "box": [
+    5,
+    28,
+    90,
+    11
+   ],
+   "caption": "Search the catalogue.",
+   "narration": "Tap Search the catalogue, and type a brand, model or reference.",
+   "enter": "fade",
+   "tap": [
+    50,
+    33.5
+   ],
+   "tap_delay": 0.4,
+   "speech": 4.23
+  },
+  {
+   "frame": "05-07-01-find-a-catalogue-watch.png",
+   "y": 0,
+   "box": [
+    3,
+    12.8,
+    94,
+    17.8
+   ],
+   "caption": "Type a reference, then pick the watch.",
+   "narration": "Type the reference, then pick the matching watch.",
+   "enter": "fade",
+   "tap": [
+    50,
+    25
+   ],
+   "tap_delay": 1.4,
+   "speech": 3.08
+  },
+  {
+   "frame": "05-08-01-catalogue-reference.png",
+   "y": 0,
+   "box": [
+    3.5,
+    28,
+    93,
+    15.6
+   ],
+   "caption": "Brand, model and reference, filled in.",
+   "narration": "Talia fills in the brand, model and reference for you. Tap Change selection if it is not the right one.",
+   "enter": "fade",
+   "speech": 7.69
+  },
+  {
+   "frame": "05-09-01-year-and-serial.png",
+   "y": 0,
+   "box": [
+    3.5,
+    25.2,
+    93,
+    27.8
+   ],
+   "caption": "Year, serial and certificate number.",
+   "narration": "Then add the year, the serial number and the Watch Register certificate number. All three are optional.",
+   "enter": "fade",
+   "speech": 6.54
+  }
+ ],
+ "cuts": [
+  3.76,
+  12.02,
+  17.28,
+  21.04,
+  27.3,
+  34.72,
+  39.48,
+  42.6,
+  49.5
+ ]
+}

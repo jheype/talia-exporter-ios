@@ -1,0 +1,273 @@
+{
+ "frames_dir": "/home/claude/ios-tut/src/shots/05-Add-watch",
+ "title": "Add a watch \u00b7 Part 2",
+ "kicker": "TALIA APP TUTORIAL",
+ "chip_label": "ADD WATCH",
+ "next": "Enter a reference manually",
+ "gap": 0.35,
+ "scenes": [
+  {
+   "frame": "05-10-01-details-and-condition.png",
+   "y": 0,
+   "box": [
+    5,
+    24.3,
+    90,
+    21.3
+   ],
+   "caption": "New or used?",
+   "narration": "Now the details. Is the watch new, or used?",
+   "fixed_top": 18.5,
+   "bar": [
+    {
+     "rect": [
+      0,
+      1456,
+      760,
+      1645
+     ],
+     "radius": 0,
+     "pad": 0
+    }
+   ],
+   "speech": 3.46
+  },
+  {
+   "frame": "05-10-01-details-and-condition.png",
+   "y": 0,
+   "box": [
+    5,
+    48,
+    90,
+    41
+   ],
+   "caption": "Box and papers.",
+   "narration": "Then say whether it comes with its original box, and with papers, such as a warranty card.",
+   "fixed_top": 18.5,
+   "bar": [
+    {
+     "rect": [
+      0,
+      1456,
+      760,
+      1645
+     ],
+     "radius": 0,
+     "pad": 0
+    }
+   ],
+   "speech": 6.54
+  },
+  {
+   "frame": "05-10-03-details-and-condition.png",
+   "y": 577,
+   "box": [
+    3,
+    38.5,
+    94,
+    37.5
+   ],
+   "caption": "Optional condition details.",
+   "narration": "You can also record the box style, full links, white tag, and whether it has been polished.",
+   "fixed_top": 18.5,
+   "bar": [
+    {
+     "rect": [
+      0,
+      1456,
+      760,
+      1645
+     ],
+     "radius": 0,
+     "pad": 0
+    }
+   ],
+   "speech": 6.54
+  },
+  {
+   "frame": "05-11-01-price-and-payment.png",
+   "y": 0,
+   "box": [
+    3,
+    19.3,
+    94,
+    40.5
+   ],
+   "caption": "Currency, cost, asking and trade prices.",
+   "narration": "On the price step, set the currency, what you paid, the asking price, and the trade asking price shown to other dealers.",
+   "enter": "fade",
+   "fixed_top": 18.5,
+   "bar": [
+    {
+     "rect": [
+      0,
+      1456,
+      760,
+      1645
+     ],
+     "radius": 0,
+     "pad": 0
+    }
+   ],
+   "speech": 8.46
+  },
+  {
+   "frame": "05-11-02-price-and-payment.png",
+   "y": 207,
+   "box": [
+    3,
+    39,
+    94,
+    25.5
+   ],
+   "caption": "How you paid the seller.",
+   "narration": "Optionally, record how you paid: cash, crypto or bank transfer.",
+   "fixed_top": 18.5,
+   "bar": [
+    {
+     "rect": [
+      0,
+      1456,
+      760,
+      1645
+     ],
+     "radius": 0,
+     "pad": 0
+    }
+   ],
+   "speech": 3.85
+  },
+  {
+   "frame": "05-11-02-price-and-payment.png",
+   "y": 207,
+   "box": [
+    3,
+    67,
+    94,
+    9
+   ],
+   "caption": "Listing it? A photo is needed.",
+   "narration": "If you will list the watch on eBay, Chrono24 or the Talia marketplace, turn this on, and a photo becomes required.",
+   "fixed_top": 18.5,
+   "bar": [
+    {
+     "rect": [
+      0,
+      1456,
+      760,
+      1645
+     ],
+     "radius": 0,
+     "pad": 0
+    }
+   ],
+   "speech": 8.08
+  },
+  {
+   "frame": "05-12-01-photo.png",
+   "y": 0,
+   "box": [
+    3,
+    19.5,
+    94,
+    62
+   ],
+   "caption": "Take or choose photos.",
+   "narration": "Take photos, or choose several from your library, and crop or rotate each one before uploading.",
+   "enter": "fade",
+   "speech": 6.15
+  },
+  {
+   "frame": "05-13-01-notes.png",
+   "y": 0,
+   "box": [
+    3,
+    19.5,
+    94,
+    15.5
+   ],
+   "caption": "Notes for your team.",
+   "narration": "Add any notes, such as how the watch arrived.",
+   "enter": "fade",
+   "speech": 3.46
+  },
+  {
+   "frame": "05-14-01-review-watch.png",
+   "y": 0,
+   "box": [
+    3,
+    19.5,
+    94,
+    49.5
+   ],
+   "caption": "Review, then add to inventory.",
+   "narration": "Review every detail, then tap Add to inventory.",
+   "enter": "fade",
+   "tap": [
+    50,
+    92.9
+   ],
+   "tap_delay": 2.2,
+   "speech": 3.08
+  },
+  {
+   "frame": "05-15-01-watch-added.png",
+   "y": 0,
+   "box": [
+    3,
+    7.5,
+    94,
+    13
+   ],
+   "caption": "Added to inventory.",
+   "narration": "The watch is now in your inventory.",
+   "enter": "fade",
+   "speech": 2.69
+  },
+  {
+   "frame": "05-15-01-watch-added.png",
+   "y": 0,
+   "box": [
+    3,
+    22.8,
+    94,
+    26.3
+   ],
+   "caption": "Send the purchase receipt.",
+   "narration": "Now send the seller a watch purchase receipt: for e-signature, which is recommended, as a PDF by email, or open the PDF yourself.",
+   "speech": 8.85
+  },
+  {
+   "frame": "05-16-01-send-receipt-to-seller.png",
+   "y": 0,
+   "box": [
+    3,
+    14.3,
+    94,
+    8.7
+   ],
+   "caption": "Email it to the seller.",
+   "narration": "Check the seller's email address, then tap Send.",
+   "enter": "fade",
+   "tap": [
+    72.6,
+    92.9
+   ],
+   "tap_delay": 1.9,
+   "speech": 3.08
+  }
+ ],
+ "cuts": [
+  3.7,
+  9.56,
+  16.08,
+  24.34,
+  29.74,
+  38.3,
+  44.9,
+  48.24,
+  52.3,
+  54.96,
+  64.66
+ ]
+}
