@@ -199,6 +199,37 @@ def scroll_compose(old, new, delta, p, fixed_top, bar=None):
     return out
 
 
+_DELTA_CACHE = {}
+
+
+def refine_delta(old, new, guess, fixed_top, bar):
+    """The pack's scroll offsets can be a few points off; find the offset where the two captures'
+    shared page content lines up best (within +-60 px of the guess)."""
+    key = (id(old), id(new), guess)
+    if key in _DELTA_CACHE:
+        return _DELTA_CACHE[key]
+    bottom = PH
+    bars = bar if isinstance(bar, list) else ([bar] if bar else [])
+    for b in bars:
+        if b.get('to_bottom', True):
+            bottom = min(bottom, b['rect'][1] - b.get('pad', 0))
+    go = cv2.cvtColor(old, cv2.COLOR_RGB2GRAY).astype(np.float32)
+    gn = cv2.cvtColor(new, cv2.COLOR_RGB2GRAY).astype(np.float32)
+    best, bd = guess, None
+    for d in range(guess - 60, guess + 61):
+        # page row y: old row y, new row y - d; use rows valid in both
+        lo = max(fixed_top, fixed_top + d)
+        hi = min(bottom, bottom + d)
+        if hi - lo < 120:
+            continue
+        a = go[lo:hi]; b = gn[lo - d:hi - d]
+        err = float(np.mean(np.abs(a - b)))
+        if bd is None or err < bd:
+            bd, best = err, d
+    _DELTA_CACHE[key] = best
+    return best
+
+
 def sheet_compose(old, new, p):
     y = int(round(PH * (1 - ease_out(p))))
     out = (old.astype(np.float32) * (1 - 0.35 * p)).astype(np.uint8)
@@ -328,7 +359,8 @@ def render(spec, out_path, preview_times=None):
             elif kind == 'fade':
                 content = (prev['img'].astype(np.float32) * (1 - p) + sc['img'].astype(np.float32) * p).astype(np.uint8)
             else:
-                delta = int(round((sc['y'] - prev['y']) * SCALE_PT))
+                delta = refine_delta(prev['img'], sc['img'], int(round((sc['y'] - prev['y']) * SCALE_PT)),
+                                     int(sc.get('fixed_top', 0) * PH / 100), sc.get('bar'))
                 content = scroll_compose(prev['img'], sc['img'], delta, p,
                                          int(sc.get('fixed_top', 0) * PH / 100), sc.get('bar'))
             ring_a = 0.0

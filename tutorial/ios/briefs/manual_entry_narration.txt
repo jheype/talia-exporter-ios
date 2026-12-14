@@ -1,0 +1,7 @@
+If a watch is not in the catalogue, choose Manual entry on the watch selection step.
+
+Type the brand, such as Rolex, Patek Philippe or Audemars Piguet, then tap Continue.
+
+Then the model. Here, Cosmograph Daytona.
+
+Finally, add the reference number if you have it, or tap Skip. The remaining steps are the same as adding from the catalogue.

@@ -1,0 +1,19 @@
+To add a watch, open Inventory and tap the plus button.
+
+First, say how you acquired the watch: owned, because you bought it, or on consignment, when the client still owns it.
+
+Next, find who you bought it from. Search your clients, or add a new one.
+
+The seller is now set. Tap the card to change it.
+
+Optionally, choose which teammate bought it, and the date. You can skip this step.
+
+Choose how to add the watch: from the catalogue of more than sixty-two thousand watches, or by manual entry.
+
+Tap Search the catalogue, and type a brand, model or reference.
+
+Type the reference, then pick the matching watch.
+
+Talia fills in the brand, model and reference for you. Tap Change selection if it is not the right one.
+
+Then add the year, the serial number and the Watch Register certificate number. All three are optional.

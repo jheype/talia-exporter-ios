@@ -119,3 +119,72 @@ if __name__ == '__main__':
     for n in ('sales', 'inventory', 'import_csv'):
         sp = json.load(open(f'{n}.json'))
         print(n, len(sp['scenes']), 'scenes, est', round(sum(s['speech'] for s in sp['scenes']), 1), 's speech')
+
+
+# ---- Add a watch (tutorial 7 split in two) and manual entry (tutorial 8) ----
+FOOT = {'rect': [0, 1456, 760, 1645], 'radius': 0, 'pad': 0}
+wiz = dict(fixed_top=18.5, bar=[FOOT])
+add1 = spec('add_watch_1', 'Add a watch · Part 1', 'ADD WATCH', 'Add a watch · Part 2', '05-Add-watch', [
+    S('../04-Inventory/' + INV, 0, [82, 81.6, 15, 5.8], 'Tap the plus button.',
+      'To add a watch, open Inventory and tap the plus button.', tap=[89.7, 84.5], tap_delay=1.2, **inv_kw),
+    S('05-01-01-choose-ownership.png', 0, [5, 25.5, 90, 23.5], 'Owned or consignment?',
+      'First, say how you acquired the watch: owned, because you bought it, or on consignment, when the client still owns it.',
+      enter='sheet'),
+    S('05-03-01-find-the-seller.png', 0, [3, 12, 94, 57], 'Find the seller, or add a new client.',
+      'Next, find who you bought it from. Search your clients, or add a new one.', enter='fade'),
+    S('05-02-01-seller-selected.png', 0, [5, 23, 90, 8], 'The seller is set.',
+      'The seller is now set. Tap the card to change it.', enter='fade'),
+    S('05-04-01-choose-staff-member.png', 0, [5, 20.5, 90, 39], 'Who bought it, and when.',
+      'Optionally, choose which teammate bought it, and the date. You can skip this step.', enter='fade'),
+    S('05-05-01-choose-entry-method.png', 0, [5, 32.3, 90, 27.5], 'From the catalogue, or by hand.',
+      'Choose how to add the watch: from the catalogue of more than sixty-two thousand watches, or by manual entry.',
+      enter='fade', tap=[45, 38.5], tap_delay=3.0),
+    S('05-06-01-look-up-a-reference.png', 0, [5, 28, 90, 11], 'Search the catalogue.',
+      'Tap Search the catalogue, and type a brand, model or reference.', enter='fade', tap=[50, 33.5], tap_delay=0.4),
+    S('05-07-01-find-a-catalogue-watch.png', 0, [3, 12.8, 94, 17.8], 'Type a reference, then pick the watch.',
+      'Type the reference, then pick the matching watch.', enter='fade', tap=[50, 25], tap_delay=1.4),
+    S('05-08-01-catalogue-reference.png', 0, [3.5, 28, 93, 15.6], 'Brand, model and reference, filled in.',
+      'Talia fills in the brand, model and reference for you. Tap Change selection if it is not the right one.', enter='fade'),
+    S('05-09-01-year-and-serial.png', 0, [3.5, 25.2, 93, 27.8], 'Year, serial and certificate number.',
+      'Then add the year, the serial number and the Watch Register certificate number. All three are optional.', enter='fade'),
+])
+
+add2 = spec('add_watch_2', 'Add a watch · Part 2', 'ADD WATCH', 'Enter a reference manually', '05-Add-watch', [
+    S('05-10-01-details-and-condition.png', 0, [5, 24.3, 90, 21.3], 'New or used?',
+      'Now the details. Is the watch new, or used?', **wiz),
+    S('05-10-01-details-and-condition.png', 0, [5, 48, 90, 41], 'Box and papers.',
+      'Then say whether it comes with its original box, and with papers, such as a warranty card.', **wiz),
+    S('05-10-03-details-and-condition.png', 577, [3, 38.5, 94, 37.5], 'Optional condition details.',
+      'You can also record the box style, full links, white tag, and whether it has been polished.', **wiz),
+    S('05-11-01-price-and-payment.png', 0, [3, 19.3, 94, 40.5], 'Currency, cost, asking and trade prices.',
+      'On the price step, set the currency, what you paid, the asking price, and the trade asking price shown to other dealers.',
+      enter='fade', **wiz),
+    S('05-11-02-price-and-payment.png', 207, [3, 39, 94, 25.5], 'How you paid the seller.',
+      'Optionally, record how you paid: cash, crypto or bank transfer.', **wiz),
+    S('05-11-02-price-and-payment.png', 207, [3, 67, 94, 9], 'Listing it? A photo is needed.',
+      'If you will list the watch on eBay, Chrono24 or the Talia marketplace, turn this on, and a photo becomes required.', **wiz),
+    S('05-12-01-photo.png', 0, [3, 19.5, 94, 62], 'Add photos and choose the cover.',
+      'Add photos with the camera, or choose them from your library. The first one becomes the cover.', enter='fade'),
+    S('05-13-01-notes.png', 0, [3, 19.5, 94, 15.5], 'Notes for your team.',
+      'Add any notes, such as how the watch arrived.', enter='fade'),
+    S('05-14-01-review-watch.png', 0, [3, 19.5, 94, 49.5], 'Review, then add to inventory.',
+      'Review every detail, then tap Add to inventory.', enter='fade', tap=[50, 92.9], tap_delay=2.2),
+    S('05-15-01-watch-added.png', 0, [3, 7.5, 94, 13], 'Added to inventory.',
+      'The watch is now in your inventory.', enter='fade'),
+    S('05-15-01-watch-added.png', 0, [3, 22.8, 94, 26.3], 'Send the purchase receipt.',
+      'Now send the seller a watch purchase receipt: for e-signature, which is recommended, as a PDF by email, or open the PDF yourself.'),
+    S('05-16-01-send-receipt-to-seller.png', 0, [3, 14.3, 94, 8.7], 'Email it to the seller.',
+      "Check the seller's email address, then tap Send.", enter='fade', tap=[72.6, 92.9], tap_delay=1.9),
+])
+
+manual = spec('manual_entry', 'Enter a reference manually', 'MANUAL', 'Review consignment terms', '05-Add-watch', [
+    S('05-05-01-choose-entry-method.png', 0, [5.5, 46.8, 89, 13], 'Not in the catalogue? Use Manual entry.',
+      'If a watch is not in the catalogue, choose Manual entry on the watch selection step.', tap=[50, 51], tap_delay=2.6),
+    S('05-18-01-manual-entry-brand.png', 0, [5, 25.5, 90, 8.5], 'Type the brand.',
+      'Type the brand, such as Rolex, Patek Philippe or Audemars Piguet, then tap Continue.', enter='fade'),
+    S('05-19-01-manual-entry-model.png', 0, [5, 25.5, 90, 8.5], 'Then the model.',
+      'Then the model. Here, Cosmograph Daytona.', enter='fade'),
+    S('05-20-01-manual-entry-reference.png', 0, [5, 25.5, 90, 8.5], 'Add the reference, or skip it.',
+      'Finally, add the reference number if you have it, or tap Skip. The remaining steps are the same as adding from the catalogue.',
+      enter='fade'),
+])
