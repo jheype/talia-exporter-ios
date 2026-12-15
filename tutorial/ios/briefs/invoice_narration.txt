@@ -1,0 +1,17 @@
+To create an invoice, open Invoices from the menu. At the top, you can see what is outstanding, what is overdue, and what is still in draft. Tap the plus button to start.
+
+First, choose the client.
+
+Search your clients, or add a new one.
+
+Choose what you are invoicing. A watch is sold under the VAT margin scheme, with no VAT. An item, such as a strap or box, has no VAT by default. A service, such as a repair, includes VAT.
+
+Describe the watch, and set the quantity and unit price. The serial number is optional. Add another item if you need one.
+
+Choose the currency, and add a discount if you want, as a percentage or a fixed amount. The total updates as you go.
+
+Set the issue date and the due date. The due date defaults to thirty days after issue, but you can change it. You can also add notes and payment terms.
+
+Check the review, then tap Create invoice.
+
+The invoice is created. Send it to your client now, view it, or tap Done.

@@ -1,0 +1,15 @@
+Open Price Intel from the menu. Your pinned watches sit at the top, each with its trade price, its change over thirty days, and its range.
+
+To find any watch, search by brand, model or reference.
+
+The results show every match, with its year and trade price. Tap one to open it.
+
+The trade price comes first, for a full set, with its range and when it was last updated.
+
+Team notes are only visible to your team. You can add a buy or sell price, and choose how long it stays valid.
+
+Price history charts the last seven days. Below are the daily and seven-day changes, the highs and lows, and the watch's specifications.
+
+To get price alerts for this watch, tap the bell.
+
+The bell fills in, so the alert is on. The pin beside it keeps the watch at the top of Price Intel.
