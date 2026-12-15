@@ -357,3 +357,25 @@ listing = spec('exchange_listing', 'List a watch on the Exchange', 'EXCHANGE', '
     S('25-03-02-stock-listing.png', 127, [8, 48, 84, 29.5], 'Location, description, offers.', N[4].strip(), **EXW),
     S('25-04-01-review-stock-listing.png', 0, [4, 18.2, 91, 31.5], 'Review, then Publish.', N[5].strip(), enter='fade', tap=[78.5, 92.8], tap_delay=9.2),
 ])
+
+
+# ---- Essentials: watch offer, team invite (last) ----
+N = T('offer')
+offer = spec('offer', 'Prepare and send a watch offer', 'OFFER', 'Invite a team member', '06-Watch', [
+    S('06-01-01-watch-overview.png', 0, [48.5, 89.5, 13.5, 5.5], 'Tap Send.', N[0].strip(), tap=[55.4, 92], tap_delay=4.6),
+    S('06-14-01-watch-menu-send.png', 0, [4.5, 77.3, 91, 7.4], 'Choose Email offer.', N[1].strip(), enter='fade', tap=[50, 81], tap_delay=0.8),
+    S('06-22-01-send-watch-offer.png', 0, [5, 22.5, 89, 12.9], 'Choose the client.', N[2].strip(), enter='fade'),
+    S('06-23-01-prepare-watch-offer.png', 0, [5, 29.3, 89, 42.5], 'Price, subject and message.', N[3].strip(), enter='fade', tap=[50, 93], tap_delay=6.6),
+    S('06-24-01-review-watch-offer.png', 0, [5, 19.8, 89, 30], 'Review, then Send offer.', N[4].strip(), enter='fade', tap=[50, 93], tap_delay=4.1),
+    S('06-25-01-offer-sent.png', 0, [4.5, 13.6, 60, 4.4], 'Offer sent.', N[5].strip(), enter='fade'),
+], cuts=[6.33, 15.15, 23.03, 31.11, 39.34])
+
+N = T('team_invite')
+team = spec('team_invite', 'Invite a team member', 'TEAM', "That's the essentials", '36-Organisation', [
+    S('../16-Workspace/16-01-04-workspace-and-settings.png', 1508, [5, 10.2, 89, 6.6], 'Open Team.', N[0].strip(), tap=[50, 13.5], tap_delay=5.0),
+    S('36-02-01-team-members.png', 0, [3.5, 14.5, 93, 26.8], 'Your team.', N[1].strip(), enter='fade', tap=[94, 8.9], tap_delay=5.6),
+    S('36-03-01-invite-a-team-member.png', 0, [5, 13.8, 89, 15.7], 'Email and role.', N[2].strip(), enter='sheet'),
+    S('36-03-01-invite-a-team-member.png', 0, [5, 30, 90.5, 4.9], 'Admin or team member.', N[3].strip(), tap=[72.5, 93], tap_delay=7.4),
+    S('36-04-01-team-member.png', 0, [3, 20.8, 93.5, 14], 'Change a role later.', N[4].strip(), enter='fade'),
+    S('36-05-01-select-role.png', 0, [3.5, 79, 93, 9.6], 'Team member or Admin.', N[5].strip(), enter='fade'),
+], next_label='SERIES COMPLETE')

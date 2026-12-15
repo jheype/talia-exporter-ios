@@ -312,7 +312,7 @@ def render(spec, out_path, preview_times=None):
 
     title_label = text_img(spec['kicker'], F_MONO, 30, (150, 170, 235, 255), spacing=9)
     title = text_img(spec['title'], F_BOLD, 150, (255, 255, 255, 255))
-    end_small = text_img('NEXT', F_MONO, 30, (150, 170, 235, 255), spacing=9)
+    end_small = text_img(spec.get('next_label', 'NEXT'), F_MONO, 30, (150, 170, 235, 255), spacing=9)
     end_title = layout_caption(spec['next'], size=84, maxw=900)
 
     def scene_at(t):
