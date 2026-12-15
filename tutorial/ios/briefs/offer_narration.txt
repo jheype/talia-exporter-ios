@@ -1,0 +1,11 @@
+To send a client an offer, open the watch in your inventory, and tap Send in the bar at the bottom.
+
+Choose Email offer. From here you can also share the watch, send a purchase receipt, or send a document for e-signature.
+
+Choose the client. Talia suggests clients whose watch interests match this watch, or you can search for anyone else.
+
+Set your offer price. The subject is filled in for you. Write a personal message, then tap Review email.
+
+Check the email. It goes out with your company branding. Tap Send offer, or Edit draft to make changes.
+
+The offer is sent, from your own email address.

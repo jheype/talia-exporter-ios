@@ -1,0 +1,11 @@
+To invite someone to your team, open the menu at the bottom right, and under Organisation, tap Team.
+
+You will see everyone on your team, their role, and when they last logged in. Tap the plus button to invite someone.
+
+Enter their email address, and choose their role.
+
+Admins can manage the team, billing and settings. Team members can use every CRM feature. Then tap Send invite.
+
+To change someone's role later, tap their name in the team list. You can also remove them from the team here.
+
+Choose Team member, or Admin.
