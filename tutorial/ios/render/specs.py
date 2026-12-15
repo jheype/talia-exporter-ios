@@ -315,3 +315,45 @@ client = spec('client_record', 'Create a client record', 'CLIENT', 'Create a wat
     S('17-11-01-additional-client-details.png', 1054, [3, 90.3, 94, 5.4], 'Save client.',
       'Tap Save client. They are now in your client list, ready to choose as a buyer.', tap=[50, 93], tap_delay=0.6),
 ])
+
+
+# ---- Essentials: invoice, market price, exchange listing ----
+def T(name):
+    return [l for l in open(f'{name}_narration.txt').read().split('\n\n') if l.strip()]
+
+N = T('invoice')
+invoice = spec('invoice', 'Create a watch invoice', 'INVOICE', "Check a watch's market price", '28-Invoices', [
+    S('28-01-01-invoices.png', 0, [5, 17.7, 90, 8], 'Outstanding, overdue and drafts.', N[0].strip(), tap=[89.5, 84.5], tap_delay=10.9),
+    S('28-04-01-new-invoice-client.png', 0, [5.5, 21.5, 88.5, 8], 'Choose the client.', N[1].strip(), enter='sheet', tap=[50, 24.8], tap_delay=0.9),
+    S('28-05-01-select-existing-client.png', 0, [4, 12, 91.5, 20.2], 'Search or add a client.', N[2].strip(), enter='fade', tap=[50, 28.5], tap_delay=1.6),
+    S('28-06-01-create-invoice-type.png', 0, [5, 25.2, 89, 35.5], 'A watch, an item or a service.', N[3].strip(), enter='fade', tap=[50, 30.5], tap_delay=2.6),
+    S('28-07-01-create-invoice-items.png', 0, [5, 19.8, 89, 38.5], 'Description, quantity and price.', N[4].strip(), enter='fade'),
+    S('28-08-01-create-invoice-pricing.png', 0, [4, 19.6, 92, 35.8], 'Currency and discount.', N[5].strip(), enter='fade'),
+    S('28-09-01-create-invoice-dates.png', 0, [4, 19.6, 92, 39.7], 'Dates, notes and terms.', N[6].strip(), enter='fade'),
+    S('28-10-01-create-invoice-review.png', 0, [4, 19.6, 92, 60.7], 'Review, then Create invoice.', N[7].strip(), enter='fade', tap=[50, 93], tap_delay=2.0),
+    S('28-11-01-invoice-created.png', 0, [4, 80, 92, 17], 'Invoice created.', N[8].strip(), enter='fade'),
+])
+
+N = T('market_price')
+MK = dict(fixed_top=25.6, bar=[PILL])
+market = spec('market_price', "Check a watch's market price", 'PRICE', 'List a watch on the Exchange', '14-Market', [
+    S('14-01-01-price-intel-and-pinned-watches.png', 0, [3, 32, 94, 39], 'Your pinned watches.', N[0].strip()),
+    S('14-02-01-search-a-reference.png', 0, [2.5, 10.6, 71.5, 4.8], 'Search any watch.', N[1].strip(), enter='fade'),
+    S('14-02-02-search-a-reference.png', 96, [3, 62, 94, 21], 'Tap a result to open it.', N[2].strip(), tap=[50, 72], tap_delay=2.8, **MK),
+    S('14-13-01-watch-price-and-specifications.png', 0, [4, 38.4, 91, 17.5], 'The trade price.', N[3].strip(), enter='sheet'),
+    S('14-13-01-watch-price-and-specifications.png', 0, [4, 56.4, 91, 35.6], 'Notes for your team.', N[4].strip()),
+    S('14-13-03-watch-price-and-specifications.png', 906, [4, 12.5, 91, 83], 'Price history and specifications.', N[5].strip(), enter='fade'),
+    S('14-13-01-watch-price-and-specifications.png', 0, [24.5, 7.4, 7.5, 3.4], 'Tap the bell.', N[6].strip(), enter='fade', tap=[28.2, 9.1], tap_delay=2.0),
+    S('14-14-01-price-alert-enabled.png', 0, [13.5, 7.2, 19.5, 3.8], 'Alert on.', N[7].strip(), enter='fade'),
+])
+
+N = T('exchange_listing')
+EXW = dict(fixed_top=11.9, bar=[FOOT])
+listing = spec('exchange_listing', 'List a watch on the Exchange', 'EXCHANGE', 'Prepare and send a watch offer', '25-Exchange-listings', [
+    S('../23-Exchange/23-01-01-discover-listings.png', 0, [84.5, 10.8, 11, 5], 'Tap + to create a listing.', N[0].strip(), tap=[90.2, 13.4], tap_delay=4.3),
+    S('25-01-01-choose-listing-source.png', 0, [5, 20.8, 90, 19.8], 'Choose from inventory.', N[1].strip(), enter='sheet', tap=[50, 35.9], tap_delay=2.4),
+    S('25-02-01-choose-from-inventory.png', 0, [5, 23.8, 89, 14.8], 'Pick the watch.', N[2].strip(), enter='fade', tap=[50, 31], tap_delay=2.0),
+    S('25-03-01-stock-listing.png', 0, [5.5, 48.9, 89, 13.7], 'Your asking price.', N[3].strip(), enter='fade'),
+    S('25-03-02-stock-listing.png', 127, [8, 48, 84, 29.5], 'Location, description, offers.', N[4].strip(), **EXW),
+    S('25-04-01-review-stock-listing.png', 0, [4, 18.2, 91, 31.5], 'Review, then Publish.', N[5].strip(), enter='fade', tap=[78.5, 92.8], tap_delay=9.2),
+])
