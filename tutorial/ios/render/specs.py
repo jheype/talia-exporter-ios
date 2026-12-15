@@ -267,3 +267,51 @@ inspect = spec('inspect_watch', 'A watch and its photos', 'WATCH', 'Add a cost t
       'Listing photos are what buyers see on the Exchange, eBay, Chrono24 and your website. Until you add some, listings use your stock photos.',
       enter='fade'),
 ])
+
+
+# ---- Essentials: sale and client record ----
+sale = spec('sale', 'Record a fully paid sale', 'SALE', 'Create a client record', '12-Log-sale', [
+    S('12-01-01-transaction-type.png', 0, [6, 19, 88, 10.8], 'Choose Regular Sale.',
+      "To log a sale, tap Log a sale in Home's quick actions, and choose Regular Sale.", tap=[50, 24.5], tap_delay=4.0),
+    S('12-04-01-choose-a-watch.png', 0, [3.5, 19.5, 93, 9.6], 'Pick the watch.',
+      'Then pick the watch you are selling from your stock.', enter='fade', tap=[50, 24], tap_delay=2.2),
+    S('12-05-01-start-from-inventory.png', 0, [6, 25.6, 88, 10.8], 'Or start from the watch.',
+      'You can also start from the watch itself, so it is already chosen. Choose Regular Sale and continue.',
+      enter='fade', tap=[50, 30.8], tap_delay=4.6),
+    S('12-07-01-choose-buyer.png', 0, [4, 12, 91.5, 20.2], 'Choose the buyer.',
+      'Choose the buyer. Search your clients, or add a new one here.', enter='fade', tap=[50, 28.5], tap_delay=2.6),
+    S('12-06-01-regular-sale-buyer.png', 0, [5.5, 31, 88.5, 12.2], 'Link the supplier or consignor.',
+      'The buyer is set. Below, you can link the supplier or consignor the watch came from.', enter='fade'),
+    S('12-08-01-regular-sale-pricing.png', 0, [4, 26.5, 92, 40], 'Price, currency and date.',
+      'Enter the sale price, the currency and the date. Talia shows your landed cost, and your profit on the sale.', enter='fade'),
+    S('12-09-01-regular-sale-payment.png', 0, [5.5, 24.6, 89, 38.6], 'Paid in full? Choose Paid.',
+      'The buyer has paid in full, so choose Paid, and set the payment date. If they have only paid a deposit, choose Deposit instead.',
+      enter='fade', tap=[50, 42.5], tap_delay=1.8),
+    S('12-09-02-regular-sale-payment.png', 221, [4, 43.5, 92, 33], 'How they paid.',
+      'Then choose how they paid. Turn on split payment if they used more than one method.', **JW),
+    S('12-10-01-regular-sale-review.png', 0, [4, 19, 92, 58.5], 'Review, then Log sale.',
+      'Check the review. The invoice due date defaults to thirty days after the sale. Then tap Log sale.',
+      enter='fade', tap=[50, 93], tap_delay=5.4),
+    S('12-13-01-sale-recorded.png', 0, [3, 80, 94, 17], 'Sale logged.',
+      'The sale is logged. Send the invoice to your client now, customise it first, or view the sale.', enter='fade'),
+])
+
+CL = dict(fixed_top=24.2, bar=[FOOT])
+client = spec('client_record', 'Create a client record', 'CLIENT', 'Create a watch invoice', '17-Clients', [
+    S('17-01-01-client-list.png', 0, [81.5, 81.5, 15.5, 6.2], 'Tap + to add a client.',
+      'To add a client, open Clients from the menu at the bottom right, then tap the plus button.',
+      tap=[89.5, 84.5], tap_delay=4.4),
+    S('17-08-01-new-client-type.png', 0, [5.5, 31.5, 89, 36.5], 'Who are you adding?',
+      'Choose who you are adding: a consumer, a dealer or supplier, or a company buying for itself. Here, a consumer.',
+      enter='sheet', tap=[50, 37], tap_delay=5.6),
+    S('17-09-01-new-consumer.png', 0, [4, 25, 92, 49.5], 'Name, email and phone.',
+      'Enter their first and last name, email and phone. A nickname is optional.', enter='fade'),
+    S('17-09-02-new-consumer.png', 352, [4, 35.4, 92, 30.1], 'Website, Instagram and ID.',
+      'You can also add their website, Instagram handle, and passport or ID number.', **CL),
+    S('17-10-01-add-postal-address.png', 607, [4, 37.8, 92, 33.2], 'Their postal address.',
+      'Open Address to add their street, city, postcode and country.', enter='fade'),
+    S('17-11-01-additional-client-details.png', 1054, [4, 27, 92, 49], 'More details.',
+      'Under More details, set their tier, preferred brands, last contact date, tags and any notes.', enter='fade'),
+    S('17-11-01-additional-client-details.png', 1054, [3, 90.3, 94, 5.4], 'Save client.',
+      'Tap Save client. They are now in your client list, ready to choose as a buyer.', tap=[50, 93], tap_delay=0.6),
+])
